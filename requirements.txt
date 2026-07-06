@@ -1,0 +1,23 @@
+# Core pipeline
+pydantic>=2.6
+duckdb>=0.10
+httpx>=0.27
+python-dotenv>=1.0
+
+# Synthetic invoice generation
+reportlab>=4.0
+
+# OCR (optional — pipeline falls back to the sidecar text layer if the
+# Tesseract binary or this package is absent)
+pytesseract>=0.3.10
+pdf2image>=1.17
+Pillow>=10.0
+
+# Human-in-the-loop review UI (optional — only needed for `review`)
+streamlit>=1.30
+
+# Dev
+pytest>=8.0
+ruff>=0.3
+black>=24.0
+mypy>=1.8
